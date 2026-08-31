@@ -86,8 +86,9 @@ export default function ContactSection() {
       id="contact"
       className="py-10 max-w-5xl mx-auto px-4 sm:px-6"
     >
+      {/* Containerized Card Box matching manixh.dev 1:1 */}
       <div className="border border-dashed border-neutral-800/90 rounded-2xl p-5 sm:p-8 bg-[#09090b] shadow-xl space-y-8">
-        <div className="mb-2">
+        <div className="mb-2 text-center md:text-left">
           <h2 className="font-serif text-3xl sm:text-4xl text-white font-normal mb-2">
             Let’s Connect
           </h2>
@@ -131,11 +132,11 @@ export default function ContactSection() {
             </div>
 
             {/* Follow me section matching screenshot with WhatsApp */}
-            <div className="space-y-3 pt-2">
+            <div className="space-y-3 pt-2 text-center md:text-left">
               <h3 className="font-serif text-2xl text-white font-normal">
                 Follow me
               </h3>
-              <div className="flex items-center gap-3">
+              <div className="flex items-center justify-center md:justify-start gap-3">
                 {/* GitHub Icon Tile */}
                 <a
                   href={personal.socials.github}
