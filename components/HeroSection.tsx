@@ -50,7 +50,6 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* Right Real User Photo - Appears TOP centered on tablet/mobile (<= 920px), right side on desktop */}
         <div className="order-1 min-[920px]:order-2 min-[920px]:col-span-1 flex items-center justify-center w-full">
           <div className="relative aspect-square w-full max-w-[240px] sm:max-w-[280px] rounded-xl overflow-hidden border border-neutral-800 shadow-2xl bg-neutral-900 mx-auto">
             <Image
@@ -64,7 +63,6 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Expanded GitHub Activity Heatmap */}
       <GithubCalendar />
     </section>
   );

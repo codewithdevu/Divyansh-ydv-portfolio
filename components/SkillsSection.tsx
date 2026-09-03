@@ -10,7 +10,6 @@ interface SkillItem {
 }
 
 export default function SkillsSection() {
-  // Exact 15 skills requested by user split across 2 marquee rows
   const row1Skills: SkillItem[] = [
     { 
       name: 'JavaScript', 
@@ -92,7 +91,6 @@ export default function SkillsSection() {
         Technology & Tools
       </h2>
 
-      {/* Marquee Container with Generous Padding to Prevent Edge Clipping */}
       <div className="relative w-full overflow-hidden space-y-4 rounded-xl py-6 px-1">
         {/* Left & Right Fade Overlays */}
         <div className="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-[#09090b] to-transparent z-10 pointer-events-none" />

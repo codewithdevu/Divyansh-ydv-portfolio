@@ -99,7 +99,6 @@ export default function ContactSection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
-          {/* Direct Contact Info & Follow Me Section */}
           <div className="space-y-6">
             <div className="bg-[#121215] border border-neutral-800 rounded-2xl p-5 sm:p-6 space-y-4">
               <div className="flex items-center justify-between">
@@ -131,7 +130,6 @@ export default function ContactSection() {
               </div>
             </div>
 
-            {/* Follow me section matching screenshot with WhatsApp */}
             <div className="space-y-3 pt-2 text-center md:text-left">
               <h3 className="font-serif text-2xl text-white font-normal">
                 Follow me
