@@ -59,6 +59,31 @@ export const PORTFOLIO_DATA = {
 
   projects: [
     {
+      id: "jheelrakshak",
+      title: "JheelRakshak",
+      subtitle: "Geo-Tagged Civic-Tech Lake Protection Platform",
+      description: "Built a bilingual (EN/Hindi) civic-tech platform for Udaipur lake stewardship featuring geo-tagged grievance reporting, privacy-first EXIF metadata stripping, an interactive public complaint map, location-based officer routing, and side-by-side before-and-after cleanup verification.",
+      fullDetails: [
+        "Built a bilingual (English / हिन्दी) civic-tech platform connecting Udaipur citizens with field officers for transparent lake grievance reporting and cleanup verification.",
+        "Implemented geo-tagged reporting with automatic EXIF metadata stripping for reporter privacy while preserving accurate GeoJSON coordinates for ward/zone-based routing.",
+        "Engineered an interactive public map powered by MapTiler vector tiles and OpenStreetMap with satellite toggle, lake and status filtering, GPS location lookup, and anonymized live pins.",
+        "Designed role-based workflows across citizen reporting, officer action queues, and administrative manual review with real-time notifications and before/after resolution photography.",
+        "Integrated Google Identity Services authentication, Cloudinary media delivery, and a live public ledger backed by REST API endpoints."
+      ],
+      techStack: ["Next.js", "TypeScript", "Node.js", "Express.js", "MongoDB", "Redis (Upstash)", "BullMQ", "Socket.IO", "Leaflet", "MapTiler", "GeoJSON", "Cloudinary", "Google OAuth", "Vercel", "Render"],
+      category: "Full-Stack",
+      liveUrl: "https://jheelrakshak-frontend.vercel.app/",
+      githubUrl: "https://github.com/codewithdevu/jheelrakshak-frontend",
+      image: "/jheelrakshak_preview.jpg",
+      featured: true,
+      architectureHighlights: [
+        "Bilingual (EN / हिन्दी) Civic-Tech UI",
+        "Geo-Tagged Reporting with EXIF Stripping",
+        "Interactive MapTiler Vector & Satellite Map",
+        "Before / After Cleanup Evidence & Live Public Ledger"
+      ]
+    },
+    {
       id: "divyanshtube",
       title: "DivyanshTube",
       subtitle: "Scalable Asynchronous Video Streaming Platform",

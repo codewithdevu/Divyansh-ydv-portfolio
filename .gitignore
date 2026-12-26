@@ -26,6 +26,9 @@ package-lock.json # (Optional: Agar aap chahte hain ki sabhi environments me exa
 *.sln
 *.sw?
 
+# TypeScript build info
+tsconfig.tsbuildinfo
+
 # OS generated files
 .DS_Store
 .DS_Store?
