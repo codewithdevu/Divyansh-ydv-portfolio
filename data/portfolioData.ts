@@ -8,6 +8,7 @@ export interface Project {
   category: 'Full-Stack' | 'Next.js' | 'Backend & System Design';
   liveUrl?: string;
   githubUrl?: string;
+  badge?: string;
   image: string;
   featured: boolean;
   architectureHighlights: string[];
@@ -33,14 +34,14 @@ export const PORTFOLIO_DATA = {
   personal: {
     name: "Divyansh Yadav",
     handle: "codewithdevu",
-    title: "MERN Stack Software Engineer",
+    title: "Full-Stack Software Engineer",
     tagline: "Product-focused Engineer who builds high-performance web apps, async media processing pipelines, and scalable APIs.",
     location: "Ajmer, Rajasthan, India",
     email: "divyanshyadav8302@gmail.com",
     phone: "+91-8302949280",
     status: "🟢 Open for Full-Time, Freelance & Collabs",
     bio: [
-      "I am a MERN Stack Software Engineer specializing in building robust, production-grade applications. I focus on high-throughput backend architectures, async processing queues, and crisp frontend experiences.",
+      "I am a Full-Stack Software Engineer specializing in building robust, production-grade applications. I focus on high-throughput backend architectures, async processing queues, and crisp frontend experiences.",
       "Currently pursuing B.Sc. in Mathematics while architecting scalable software systems like DivyanshTube (asynchronous video processing with BullMQ & FFmpeg) and Mystery Message (type-safe anonymous messaging platform)."
     ],
     socials: {
@@ -50,7 +51,7 @@ export const PORTFOLIO_DATA = {
       email: "mailto:divyanshyadav8302@gmail.com"
     },
     stats: [
-      { label: "Core Stack", value: "MERN + Next.js 15" },
+      { label: "Core Stack", value: "Full-Stack + Next.js 15" },
       { label: "Async Pipelines", value: "BullMQ & Redis" },
       { label: "Video Tech", value: "FFmpeg & HLS" },
       { label: "Math Background", value: "B.Sc. Mathematics" }
@@ -62,8 +63,10 @@ export const PORTFOLIO_DATA = {
       id: "jheelrakshak",
       title: "JheelRakshak",
       subtitle: "Geo-Tagged Civic-Tech Lake Protection Platform",
-      description: "Built a bilingual (EN/Hindi) civic-tech platform for Udaipur lake stewardship featuring geo-tagged grievance reporting, privacy-first EXIF metadata stripping, an interactive public complaint map, location-based officer routing, and side-by-side before-and-after cleanup verification.",
+      badge: "Top 10 · Google Cloud Hackathon, Udaipur (Dec 20, 2026)",
+      description: "Top 10 project at the Google Cloud Event Hackathon in Udaipur (Dec 20, 2026). Built a bilingual (EN/Hindi) civic-tech platform for Udaipur lake stewardship featuring geo-tagged grievance reporting, privacy-first EXIF metadata stripping, an interactive public complaint map, location-based officer routing, and side-by-side before-and-after cleanup verification.",
       fullDetails: [
+        "Selected in the Top 10 at the Google Cloud Event Hackathon in Udaipur (Dec 20, 2026).",
         "Built a bilingual (English / हिन्दी) civic-tech platform connecting Udaipur citizens with field officers for transparent lake grievance reporting and cleanup verification.",
         "Implemented geo-tagged reporting with automatic EXIF metadata stripping for reporter privacy while preserving accurate GeoJSON coordinates for ward/zone-based routing.",
         "Engineered an interactive public map powered by MapTiler vector tiles and OpenStreetMap with satellite toggle, lake and status filtering, GPS location lookup, and anonymized live pins.",
@@ -77,6 +80,7 @@ export const PORTFOLIO_DATA = {
       image: "/jheelrakshak_preview.jpg",
       featured: true,
       architectureHighlights: [
+        "Top 10 · Google Cloud Event Hackathon, Udaipur (Dec 20, 2026)",
         "Bilingual (EN / हिन्दी) Civic-Tech UI",
         "Geo-Tagged Reporting with EXIF Stripping",
         "Interactive MapTiler Vector & Satellite Map",

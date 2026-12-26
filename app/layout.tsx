@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Divyansh Yadav | MERN Stack Software Engineer',
+  title: 'Divyansh Yadav | Full-Stack Software Engineer',
   description:
-    'Product-focused MERN Stack Software Engineer specializing in Next.js 15, TypeScript, Node.js, Express, MongoDB, and high-performance backend systems.',
+    'Product-focused Full-Stack Software Engineer specializing in Next.js 15, TypeScript, Node.js, Express, MongoDB, and high-performance backend systems.',
   icons: {
     icon: '/favicon.ico',
   },

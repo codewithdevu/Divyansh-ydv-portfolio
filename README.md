@@ -1,4 +1,4 @@
-# Divyansh Yadav - MERN Stack Developer Portfolio
+# Divyansh Yadav - Full-Stack Developer Portfolio
 
 Clean, high-signal, developer-focused portfolio inspired by [ayushworks.com](https://ayushworks.com/).
 

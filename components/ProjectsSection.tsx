@@ -3,7 +3,7 @@
 import React, { useRef } from 'react';
 import Image from 'next/image';
 import { PORTFOLIO_DATA } from '@/data/portfolioData';
-import { ExternalLink, Github } from 'lucide-react';
+import { Award, ExternalLink, Github } from 'lucide-react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 
 interface SingleProjectProps {
@@ -80,6 +80,14 @@ function ProjectCardContent({ project }: SingleProjectProps) {
               )}
             </div>
           </div>
+
+          {/* Achievement / Hackathon Badge */}
+          {project.badge && (
+            <div className="inline-flex items-center gap-1.5 w-fit px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg bg-[#141417] border border-neutral-800 text-[9px] xs:text-[10px] sm:text-xs font-mono text-neutral-200 font-medium">
+              <Award className="w-3 h-3 text-neutral-400 shrink-0" />
+              <span>{project.badge}</span>
+            </div>
+          )}
 
           {/* Description - Compact & Line Clamped on Mobile */}
           <p className="text-[12px] sm:text-xs md:text-sm text-neutral-300 leading-snug sm:leading-relaxed font-sans font-normal line-clamp-3 sm:line-clamp-none">
