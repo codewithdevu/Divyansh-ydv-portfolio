@@ -13,7 +13,7 @@ interface SingleProjectProps {
 function ProjectCardContent({ project }: SingleProjectProps) {
   return (
     <div className="border border-dashed border-neutral-800/90 rounded-2xl p-3.5 sm:p-5 md:p-6 bg-[#09090b] hover:border-neutral-700 transition-colors w-full">
-      <div className="flex flex-col md:flex-row gap-3.5 sm:gap-6 md:gap-8 items-start">
+      <div className="flex flex-col md:flex-row gap-3.5 sm:gap-6 md:gap-8 items-start md:items-center">
         {/* Left Column: Image Screenshot Container */}
         <div className="w-full md:w-[42%] shrink-0">
           <div className="relative w-full rounded-xl overflow-hidden border border-neutral-800/90 bg-[#09090b] shadow-xl flex flex-col group">
@@ -47,7 +47,7 @@ function ProjectCardContent({ project }: SingleProjectProps) {
         </div>
 
         {/* Right Column: Title, Live/Repo Badges, Description, Technologies Used */}
-        <div className="w-full md:w-[58%] flex flex-col space-y-2 sm:space-y-3">
+        <div className="w-full md:flex-1 md:min-w-0 flex flex-col space-y-2 sm:space-y-3">
           {/* Title & Live / GitHub Buttons Row */}
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-base xs:text-lg sm:text-2xl font-bold text-white font-sans tracking-tight">

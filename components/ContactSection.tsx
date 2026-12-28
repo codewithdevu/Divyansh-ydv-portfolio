@@ -99,12 +99,12 @@ export default function ContactSection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
-          <div className="space-y-6">
-            <div className="bg-[#121215] border border-neutral-800 rounded-2xl p-5 sm:p-6 space-y-4">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-3 text-white">
-                  <Mail className="w-5 h-5 text-neutral-300 shrink-0" />
-                  <span className="font-mono text-xs sm:text-sm truncate">{personal.email}</span>
+          <div className="space-y-6 min-w-0">
+            <div className="bg-[#121215] border border-neutral-800 rounded-2xl p-4 sm:p-5 lg:p-6 space-y-4">
+              <div className="flex items-center justify-between gap-2 min-w-0">
+                <div className="flex items-center gap-2.5 lg:gap-3 text-white min-w-0 flex-1">
+                  <Mail className="w-4 h-4 lg:w-5 lg:h-5 text-neutral-300 shrink-0" />
+                  <span className="font-mono text-xs lg:text-sm truncate min-w-0">{personal.email}</span>
                 </div>
                 <button
                   onClick={handleCopyEmail}
@@ -119,14 +119,14 @@ export default function ContactSection() {
                 </button>
               </div>
 
-              <div className="flex items-center gap-3 text-neutral-300 font-mono text-xs sm:text-sm pt-2 border-t border-neutral-800/80">
+              <div className="flex items-center gap-2.5 lg:gap-3 text-neutral-300 font-mono text-xs lg:text-sm pt-2 border-t border-neutral-800/80 min-w-0">
                 <Phone className="w-4 h-4 text-neutral-400 shrink-0" />
-                <span>{personal.phone}</span>
+                <span className="truncate">{personal.phone}</span>
               </div>
 
-              <div className="flex items-center gap-3 text-neutral-300 font-mono text-xs sm:text-sm pt-2 border-t border-neutral-800/80">
+              <div className="flex items-center gap-2.5 lg:gap-3 text-neutral-300 font-mono text-xs lg:text-sm pt-2 border-t border-neutral-800/80 min-w-0">
                 <MapPin className="w-4 h-4 text-neutral-400 shrink-0" />
-                <span>{personal.location}</span>
+                <span className="truncate">{personal.location}</span>
               </div>
             </div>
 
